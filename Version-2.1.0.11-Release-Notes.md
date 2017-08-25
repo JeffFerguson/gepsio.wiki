@@ -37,7 +37,7 @@ A container for a collection of XBRL schemas. Previous versions exposed a simple
 # Conformance
 * Attribute values on facts are now checked to ensure that they are convertable to the attribute's defined data type (see conformance test XBRL-CONF-CR5-2012-01-24 314-lax-validation-04.xml).
 
-# Conformance Tests In XBRL-CONF-CR5-2012-01-24 Passed by Gepsio
+# Conformance Tests In XBRL-CONF-2014-12-10 Passed by Gepsio
 Tests marked ***NEW*** failed in previous releases but now pass due to Gepsio's increased conformance with the XBRL 2.1 Specification.
 ## Identifier Scope [Section 4.3  The Item Element]
 * 301-01-IdScopeValid.xml [301.01 Valid example of id attribute.]
