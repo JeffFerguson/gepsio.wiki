@@ -7,4 +7,4 @@
 * [Twitter](http://www.twitter.com/gepsioxbrl)
 * [Google+](https://plus.google.com/114817699171482849555)
 * [NuGet package](https://www.nuget.org/packages/Gepsio/)
-* [blog](http://gepsio.wordpress.com)
+* [Blog](http://gepsio.wordpress.com)
