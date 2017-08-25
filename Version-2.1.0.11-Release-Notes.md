@@ -1,5 +1,3 @@
-# Gepsio v2.1.0.11 Release Notes
-
 # Design
 * Gepsio is now available for .NET Standard 2.0, which offers support for the following platforms:
   * .NET Framework 4.6.1
