@@ -1,6 +1,7 @@
 # Release Notes
 * [v2.1.0.11](Version-2.1.0.11-Release-Notes)
-
+# Miscellaneous
+* [Version Numbering](Version-Numbering-Scheme)
 #  Contact Links
 * [Email](mailto:gepsioxbrl@outlook.com)
 * [Facebook](http://www.facebook.com/gepsio)
