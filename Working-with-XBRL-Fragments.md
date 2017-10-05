@@ -1,4 +1,4 @@
-Gepsio arranges XBRL instance data loaded into an `XbrlDocument` instance into fragments. Each fragment is on object of class `JeffFerguson.Gepsio.XbrlFragment`, and `XbrlDocument` object manages a property called `XbrlFragments`, which is a list of `XbrlFragment` objects. XBRL data is found in an XBRL fragment.
+Gepsio arranges XBRL instance data loaded into an `XbrlDocument` instance into fragments. Each fragment is an object of class `JeffFerguson.Gepsio.XbrlFragment`, and the `XbrlDocument` class manages a property called `XbrlFragments`, which is a list of `XbrlFragment` objects. XBRL data is found in an XBRL fragment.
 
 An XBRL fragment is a fragment of XBRL data having an `<xbrl>` tag as its root. In the generic case, an XBRL document will have an `<xbrl>` tag as the root tag of the XML document, and, in this case, the entire XBRL document is one large XBRL fragment. However, [section 4.1 of the XBRL 2.1 Specification](http://www.xbrl.org/Specification/XBRL-2.1/REC-2003-12-31/XBRL-2.1-REC-2003-12-31+corrected-errata-2013-02-20.html#_4.1) makes provisions for multiple XBRL fragments to be stored in a single document:
 
