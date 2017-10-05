@@ -1,3 +1,5 @@
+# Working with Gepsio
+* [Loading XBRL Instances](Loading-XBRL-Instances)
 # Release Notes
 * [v2.1.0.11](Version-2.1.0.11-Release-Notes)
 # Miscellaneous
