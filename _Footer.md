@@ -1,1 +1,1 @@
-[Email](mailto:gepsioxbrl@outlook.com) | [Facebook](http://www.facebook.com/gepsio) | [Twitter](http://www.twitter.com/gepsioxbrl) | [Google+](https://plus.google.com/114817699171482849555)
+[Email](mailto:gepsioxbrl@outlook.com) | [Facebook](http://www.facebook.com/gepsio) | [Twitter](http://www.twitter.com/gepsioxbrl) | [Google+](https://plus.google.com/114817699171482849555) | [NuGet](https://www.nuget.org/packages/Gepsio/)
