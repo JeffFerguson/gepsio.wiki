@@ -1,4 +1,5 @@
 # Working with Gepsio
+The pages in this section show you how you can get started with Gepsio, illustrating how you can get started working with XBRL documents. Gepsio can do much more than what is documented in these pages, but this information should get you well on your way to understanding the basics.
 * [Loading XBRL Instances](Loading-XBRL-Instances)
 * [Validating XBRL Instances](Validating-XBRL-Instances)
 * [XBRL Fragments](Working-with-XBRL-Fragments)
