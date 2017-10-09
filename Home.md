@@ -4,6 +4,7 @@ The pages in this section show you how you can get started with Gepsio, illustra
 * [Validating XBRL Instances](Validating-XBRL-Instances)
 * [XBRL Fragments](Working-with-XBRL-Fragments)
 * [XBRL Facts](Working-with-XBRL-Facts)
+* [XBRL Units](Working-with-XBRL-Units)
 # Release Notes
 * [v2.1.0.11](Version-2.1.0.11-Release-Notes)
 # Miscellaneous
