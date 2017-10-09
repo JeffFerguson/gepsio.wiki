@@ -33,3 +33,5 @@ namespace Load
     }
 }
 ```
+
+The only file that you need to specify in the call to `Load()` is the name of the XBRL document. Gepsio will automatically discover and load all of the related documents, such as schemas and linkbase documents. Your code does not have to specify the location of any of those ancillary documents, since Gepsio will find and load them automatically for you.
