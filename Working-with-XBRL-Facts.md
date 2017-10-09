@@ -172,3 +172,15 @@ namespace Facts
     }
 }
 ```
+# Finding Facts By Name or ID
+The `Facts` property on an `XbrlFragment` object exposes some helper methods to quickly find a specific fact. For example, if you are looking for a specific fact, and you know its name, you can call a method called `GetFactByName()`:
+
+```
+var factFound = currentFragment.Facts.GetFactByName(factName);
+```
+If the XBRL fragment has more than one fact with the same name, then you can call `GetFactsByName()` to return a list of facts matching the supplied fact name:
+
+```
+var listOfFactsFound = currentFragment.Facts.GetFactsByName(factName);
+```
+If you know a fact's ID, then you can call `GetFactByID()` or `GetFactsByID()` on an `XbrlFragment` object to find a fact, or set of facts, by their ID.
