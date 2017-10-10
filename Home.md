@@ -17,3 +17,5 @@ The pages in this section show you how you can get started with Gepsio, illustra
 * [Google+](https://plus.google.com/114817699171482849555)
 * [NuGet package](https://www.nuget.org/packages/Gepsio/)
 * [Blog](http://gepsio.wordpress.com)
+# Specifications
+* [XBRL 2.1 Recommendation 31 December 2003 with errata corrections to 20 February 2013](http://www.xbrl.org/Specification/XBRL-2.1/REC-2003-12-31/XBRL-2.1-REC-2003-12-31+corrected-errata-2013-02-20.html)
