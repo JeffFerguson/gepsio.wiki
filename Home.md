@@ -6,8 +6,6 @@ The pages in this section show you how you can get started with Gepsio, illustra
 * [XBRL Facts](Working-with-XBRL-Facts)
 * [XBRL Units](Working-with-XBRL-Units)
 * [XBRL Contexts](Working-with-XBRL-Contexts)
-# Release Notes
-* [v2.1.0.11](Version-2.1.0.11-Release-Notes)
 # Miscellaneous
 * [Version Numbering](Version-Numbering-Scheme)
 #  Contact Links
