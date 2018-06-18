@@ -9,7 +9,7 @@ The AssemblyVersion and the FileVersion attributes for the Gepsio assembly are s
 
 For example, you can interpret a release of Gepsio with a version number of 2.1.1.0 as "version 1.0 of Gepsio supporting version 2.1 of the XBRL Specification".
 
-The _y_ value will start at 1 for each release supporting a new version of the XBRL Specification and will be incremented whenever a new release features a backward-incompatible change to code written against earlier releases. The z value will start at 0 for each release supporting a new version of the XBRL Specification and will be incremented whenever a new release features a backward-compatible change to code written against earlier releases. 
+The _y_ value will start at 1 for each release supporting a new version of the XBRL Specification and will be incremented whenever a new release features a backward-incompatible change to code written against earlier releases. The _z_ value will start at 0 for each release supporting a new version of the XBRL Specification and will be incremented whenever a new release features a backward-compatible change to code written against earlier releases. 
 # Community Technology Previews
 The Gepsio project releases interim binaries called Community Technology Previews (CTPs). A CTP release provides a "sneak peak" into the future, including key features that are envisioned for Gepsio’s 2.1.1.0 release. The goal of a CTP release is to get an initial code base into the hands of early adopters so that work can begin on client applications wishing to make use of the Gepsio engine. A CTP, by its very nature, is early code and its design may or may not change by Gepsio’s 2.1.1.0 release.
 
