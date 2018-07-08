@@ -4,6 +4,8 @@ The `XbrlDocument` class maintains a Boolean property called `IsValid` which wil
 
 If the document instance is invalid, then you can examine an `XbrlDocument` property called `ValidationErrors` to get more information about why the loaded instance is invalid. The `ValidationErrors` property is a list of objects of type `JeffFerguson.Gepsio.ValidationError`. The `ValidationError` class maintains a string property called `Message` which describes the validation error.
 
+If Gepsio determines that a document instance is invalid, it still provides the same object model that it provides for a valid instance. Code should still be able to traverse the document's fragments, schemas, facts, and other entities, provided that the necessary level of information could still be loaded. If `IsValid` evaluates to `false` for a loaded document instance, you don't need to assume that there is no object model information is available. The only issue is that, depending on the type of errors that were encountered during validation, some of the information in the object model may be inaccurate or incorrect.
+
 The following example demonstrates checking for validity in a loaded document instance:
 
 ```
