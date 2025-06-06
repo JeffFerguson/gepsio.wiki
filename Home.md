@@ -10,6 +10,7 @@ The pages in this section show you how you can get started with Gepsio, illustra
 * [XBRL Contexts](Working-with-XBRL-Contexts)
 # Miscellaneous
 * [Version Numbering](Version-Numbering-Scheme)
+* [Using Gepsio with Python](Using-Gepsio-with-Python)
 #  Contact Links
 * [Email](mailto:gepsioxbrl@outlook.com)
 * [Facebook](http://www.facebook.com/gepsio)
