@@ -13,6 +13,7 @@ The pages in this section show you how you can get started with Gepsio, illustra
 * [Using Gepsio with Python](Using-Gepsio-with-Python)
 # Class Documentation
 * [CalculationLink](https://github.com/JeffFerguson/gepsio/wiki/JeffFerguson.Gepsio.CalculationLink)
+* [CalculationLinkbaseDocument](https://github.com/JeffFerguson/gepsio/wiki/JeffFerguson.Gepsio.CalculationLinkbaseDocument)
 #  Contact Links
 * [Email](mailto:gepsioxbrl@outlook.com)
 * [Facebook](http://www.facebook.com/gepsio)
