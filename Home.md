@@ -11,12 +11,6 @@ The pages in this section show you how you can get started with Gepsio, illustra
 # Miscellaneous
 * [Version Numbering](Version-Numbering-Scheme)
 * [Using Gepsio with Python](Using-Gepsio-with-Python)
-# Class Documentation
-* [CalculationLink](https://github.com/JeffFerguson/gepsio/wiki/JeffFerguson.Gepsio.CalculationLink)
-* [CalculationLinkbaseDocument](https://github.com/JeffFerguson/gepsio/wiki/JeffFerguson.Gepsio.CalculationLinkbaseDocument)
-* [Context](https://github.com/JeffFerguson/gepsio/wiki/JeffFerguson.Gepsio.Context)
-* [ContextValidationError](https://github.com/JeffFerguson/gepsio/wiki/JeffFerguson.Gepsio.ContextValidationError)
-* [DecimalValidationError](https://github.com/JeffFerguson/gepsio/wiki/JeffFerguson.Gepsio.DecimalValidationError)
 #  Contact Links
 * [Email](mailto:gepsioxbrl@outlook.com)
 * [Facebook](http://www.facebook.com/gepsio)
