@@ -14,7 +14,7 @@ The pages in this section show you how you can get started with Gepsio, illustra
 #  Contact Links
 * [Email](mailto:gepsioxbrl@outlook.com)
 * [Facebook](http://www.facebook.com/gepsio)
-* [Twitter](http://www.twitter.com/gepsioxbrl)
+* [X](http://www.x.com/gepsioxbrl)
 * [NuGet package](https://www.nuget.org/packages/Gepsio/)
 * [Blog](http://gepsio.wordpress.com)
 # Gepsio on YouTube
