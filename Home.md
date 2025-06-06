@@ -16,6 +16,7 @@ The pages in this section show you how you can get started with Gepsio, illustra
 * [CalculationLinkbaseDocument](https://github.com/JeffFerguson/gepsio/wiki/JeffFerguson.Gepsio.CalculationLinkbaseDocument)
 * [Context](https://github.com/JeffFerguson/gepsio/wiki/JeffFerguson.Gepsio.Context)
 * [ContextValidationError](https://github.com/JeffFerguson/gepsio/wiki/JeffFerguson.Gepsio.ContextValidationError)
+* [DecimalValidationError](https://github.com/JeffFerguson/gepsio/wiki/JeffFerguson.Gepsio.DecimalValidationError)
 #  Contact Links
 * [Email](mailto:gepsioxbrl@outlook.com)
 * [Facebook](http://www.facebook.com/gepsio)
